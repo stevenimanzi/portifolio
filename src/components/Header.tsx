@@ -12,7 +12,7 @@ const links = [
   { to: '/projects', label: 'Projects', title: 'My Projects & Portfolio' }
 ];
 
-const mobileLinks = [...links, { to: '/contact', label: 'Contact', title: 'Contact Steven Imanzi' }];
+const mobileLinks = [...links, { to: '/contact', label: 'Contact', title: 'Contact Steven IMANZI' }];
 
 const WHATSAPP_MESSAGE = "Hello Steven, I'd like to talk about a project.";
 
@@ -54,17 +54,17 @@ export default function Header() {
         aria-label="Main Navigation"
       >
         <div className="header-profile">
-          <Link to="/" aria-label="Steven Imanzi Home" onClick={close}>
+          <Link to="/" aria-label="Steven IMANZI Home" onClick={close}>
             <img
               src={profileImg}
-              alt="Steven Imanzi - Web Software Developer in Kigali, Rwanda"
+              alt="Steven IMANZI - Web Software Developer in Kigali, Rwanda"
               className="header-profile-img"
-              title="Steven Imanzi - Web Software Developer in Kigali, Rwanda"
+              title="Steven IMANZI - Web Software Developer in Kigali, Rwanda"
             />
           </Link>
         </div>
 
-        <span className="header-name">Steven Imanzi</span>
+        <span className="header-name">Steven IMANZI</span>
 
         
         <div className="header-links">
@@ -74,7 +74,7 @@ export default function Header() {
         </div>
 
         <div className="header-right-actions">
-          <Link to="/contact" className="header-contact-btn desktop-only-btn" title="Contact Steven Imanzi">
+          <Link to="/contact" className="header-contact-btn desktop-only-btn" title="Contact Steven IMANZI">
             Contact
           </Link>
 

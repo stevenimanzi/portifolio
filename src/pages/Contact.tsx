@@ -120,9 +120,9 @@ export default function Contact() {
   return (
     <div className="contact-page">
       <PageHero
-        title="Get In"
-        accent="Touch"
-        subtitle="Have a project in mind or want to discuss a partnership? I'd love to hear from you."
+        title="Contact"
+        accent="Me"
+        subtitle="Tell me about your project."
       />
 
       <div className="page-body contact-container">

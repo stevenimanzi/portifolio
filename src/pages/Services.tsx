@@ -18,15 +18,15 @@ export default function Services() {
   return (
     <div className="services-page">
       <PageHero
-        title="What I can"
-        accent="do for you"
-        subtitle="End-to-end digital engineering, native mobile apps, software quality assurance, database management, and organic search growth."
+        title="What I"
+        accent="Do"
+        subtitle="Web, mobile, QA, databases, and SEO."
       />
 
       <div className="services-carousel-wrap">
         <FramerMarqueeCarousel
-          title={<>Full-spectrum <strong>capabilities.</strong></>}
-          subtitle="From custom web applications to native mobile apps, software testing, and database architecture, every service is delivered end-to-end with high precision."
+          title={<>My <strong>Services.</strong></>}
+          subtitle="Practical digital solutions built for results."
           direction="left"
           items={servicesData.map(s => ({
             id: s.id,

@@ -73,9 +73,9 @@ export default function Projects() {
     return (
       <div className="projects-page">
         <PageHero
-          title="Featured"
+          title="My"
           accent="Projects"
-          subtitle="Systems, platforms, and websites built to solve real business problems."
+          subtitle="Systems and websites built for real needs."
         />
         <div className="page-body projects-body">
           <CtaBand
@@ -90,9 +90,9 @@ export default function Projects() {
   return (
     <div className="projects-page">
       <PageHero
-        title="Featured"
+        title="My"
         accent="Projects"
-        subtitle="Systems, platforms, and websites built to solve real business problems."
+        subtitle="Systems and websites built for real needs."
       />
 
       <div className="page-body projects-body">

@@ -69,7 +69,7 @@ export default function Home() {
         <FramerMarqueeCarousel
           sectionId="services"
           title={<>What I can <strong>do for you.</strong></>}
-          subtitle="Specialized digital engineering, mobile applications, software quality assurance, database management, and organic search growth."
+          subtitle="Web, mobile, QA, databases, and SEO."
           direction="left"
           items={servicesData.map(s => ({
             id: s.id,
@@ -90,8 +90,8 @@ export default function Home() {
       {projects.length > 0 && (
         <FramerMarqueeCarousel
           sectionId="my-work"
-          title={<>Selected works &amp; <strong>engineering.</strong></>}
-          subtitle="A curated selection of real production systems, enterprise business solutions, and web applications built from scratch."
+          title={<>Selected <strong>work.</strong></>}
+          subtitle="Real systems and web applications built for business."
           direction="right"
           cardLayout="showcase"
           items={projects.map(p => ({
@@ -101,8 +101,7 @@ export default function Home() {
             description: p.description,
             image: p.images[0] || '',
             link: p.link !== '#' ? p.link : undefined,
-            detailLink: `/projects?project=${p.id}`,
-            ctaText: 'Explore Project'
+            ctaText: 'Visit Site'
           }))}
         />
       )}

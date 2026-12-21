@@ -60,7 +60,7 @@ export default function AdminLogin() {
   const [info, setInfo] = useState('');
 
   useEffect(() => {
-    document.title = 'Admin Gateway | Steven Imanzi';
+    document.title = 'Admin Gateway | Steven IMANZI';
   }, []);
 
   useEffect(() => {
@@ -166,7 +166,7 @@ export default function AdminLogin() {
         <div className="adm-brand">
           <span className="adm-logo" aria-hidden="true">SI</span>
           <div>
-            <strong>Steven Imanzi</strong>
+            <strong>Steven IMANZI</strong>
             <small>Executive Control Panel</small>
           </div>
         </div>
@@ -189,7 +189,7 @@ export default function AdminLogin() {
         </div>
 
         <div className="adm-side-foot">
-          <small className="adm-muted">© {new Date().getFullYear()} Steven Imanzi. Secure Infrastructure.</small>
+          <small className="adm-muted">© {new Date().getFullYear()} Steven IMANZI. Secure Infrastructure.</small>
         </div>
       </aside>
 

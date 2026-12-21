@@ -73,7 +73,7 @@ function Shell({ email }: { email: string }) {
   const drawerOpen = drawerOn === pathname;
 
   useEffect(() => {
-    document.title = `${unread > 0 ? `(${unread}) ` : ''}${titles[pathname] ?? 'Admin'} | Admin · Steven Imanzi`;
+    document.title = `${unread > 0 ? `(${unread}) ` : ''}${titles[pathname] ?? 'Admin'} | Admin · Steven IMANZI`;
   }, [pathname, unread]);
 
   const saveToDatabase = async () => {
@@ -125,7 +125,7 @@ function Shell({ email }: { email: string }) {
         <div className="adm-brand">
           <span className="adm-logo" aria-hidden="true">SI</span>
           <div>
-            <strong>Steven Imanzi</strong>
+            <strong>Steven IMANZI</strong>
             <small>Admin</small>
           </div>
           <button type="button" className="adm-iconbtn adm-only-mobile" onClick={() => setDrawerOn(null)} aria-label="Close menu">

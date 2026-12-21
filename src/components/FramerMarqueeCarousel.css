@@ -127,8 +127,8 @@
 .framer-tc-card {
   width: 360px;
   min-width: 360px;
-  height: 480px;
-  min-height: 480px;
+  height: 420px;
+  min-height: 420px;
   position: relative;
   overflow: hidden;
   border-radius: 24px;
@@ -352,8 +352,8 @@
 .framer-tc-card--showcase {
   width: 380px;
   min-width: 380px;
-  height: 520px;
-  min-height: 520px;
+  height: 460px;
+  min-height: 460px;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -540,15 +540,15 @@
     width: calc(100vw - 2.5rem);
     min-width: calc(100vw - 2.5rem);
     max-width: 340px;
-    height: 450px;
-    min-height: 450px;
+    height: 390px;
+    min-height: 390px;
   }
   .framer-tc-card--showcase {
     width: calc(100vw - 2.5rem);
     min-width: calc(100vw - 2.5rem);
     max-width: 340px;
     height: auto;
-    min-height: 490px;
+    min-height: 430px;
     padding: 16px;
   }
   .framer-showcase-media-frame {

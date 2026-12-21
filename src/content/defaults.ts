@@ -148,42 +148,42 @@ export const defaultSite: SiteSettings = {
 };
 
 export const defaultSeo: SeoSettings = {
-  siteName: 'Steven Imanzi',
-  description: 'Steven Imanzi is a top-rated Full-Stack Web & Mobile App Developer, Software QA Engineer, and SEO Specialist based in Kigali, Rwanda. Transforming businesses with custom web apps, mobile solutions, software testing, database architecture, and high-converting search rankings.',
-  keywords: 'Software Developer Kigali, Web Developer Rwanda, Mobile App Development Rwanda, Flutter Developer Kigali, Software Testing QA Rwanda, Database Management MySQL, SEO Services Kigali, E-Commerce Development Rwanda, Best Web Developer East Africa, Steven Imanzi',
-  author: 'Steven Imanzi',
+  siteName: 'Steven IMANZI',
+  description: 'Steven IMANZI is a top-rated Full-Stack Web & Mobile App Developer, Software QA Engineer, and SEO Specialist based in Kigali, Rwanda. Transforming businesses with custom web apps, mobile solutions, software testing, database architecture, and high-converting search rankings.',
+  keywords: 'Software Developer Kigali, Web Developer Rwanda, Mobile App Development Rwanda, Flutter Developer Kigali, Software Testing QA Rwanda, Database Management MySQL, SEO Services Kigali, E-Commerce Development Rwanda, Best Web Developer East Africa, Steven IMANZI',
+  author: 'Steven IMANZI',
   canonicalUrl: 'https://stevenimanzi.info',
   ogImage: '/steven_imanzi.png',
   twitterHandle: '@StivenImanzi',
   robotsIndex: true,
   googleVerification: 'EZr_p_be_WwibXUZipjmZEq4qiDRIFPNoYiJdnxpVPI',
-  orgName: 'Steven Imanzi',
+  orgName: 'Steven IMANZI',
   orgCity: 'Kigali',
   orgCountry: 'RW',
   pages: {
     home: {
-      title: 'Steven Imanzi | Full-Stack Web & Mobile Developer, Software QA & SEO in Rwanda',
+      title: 'Steven IMANZI',
       description: 'Top-rated Full-Stack Web & Mobile Developer, Software QA Specialist, and SEO Expert in Kigali, Rwanda. Building scalable web applications, mobile apps, and robust databases.',
       image: ''
     },
     skills: {
-      title: 'Skills & Tech Stack | Steven Imanzi',
-      description: 'Explore the technical proficiencies of Steven Imanzi: React, Flutter, Node.js, Python, TypeScript, MySQL, PostgreSQL, QA Automation, and Cloud Infrastructure.',
+      title: 'My Skills | Steven IMANZI',
+      description: 'Explore the technical proficiencies of Steven IMANZI: React, Flutter, Node.js, Python, TypeScript, MySQL, PostgreSQL, QA Automation, and Cloud Infrastructure.',
       image: ''
     },
     services: {
-      title: 'Services | What I Can Do For You | Steven Imanzi',
+      title: 'Services | Steven IMANZI',
       description: 'Explore professional digital engineering services: Web Development, Mobile App Development, SEO, Software Testing & QA, E-Commerce Setup, and Database Design & Management in Kigali, Rwanda.',
       image: ''
     },
     projects: {
-      title: 'Projects & Portfolio | Steven Imanzi',
-      description: 'Explore enterprise systems, web applications, and digital platforms engineered by Steven Imanzi for leading businesses across Rwanda and internationally.',
+      title: 'Projects | Steven IMANZI',
+      description: 'Explore enterprise systems, web applications, and digital platforms engineered by Steven IMANZI for leading businesses across Rwanda and internationally.',
       image: ''
     },
     contact: {
-      title: 'Contact Steven Imanzi | Software & Web Developer in Kigali',
-      description: 'Ready to build high-performance software or elevate your online presence? Contact Steven Imanzi for consultations, project estimates, or technical partnerships.',
+      title: 'Contact | Steven IMANZI',
+      description: 'Ready to build high-performance software or elevate your online presence? Contact Steven IMANZI for consultations, project estimates, or technical partnerships.',
       image: ''
     }
   }

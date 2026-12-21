@@ -289,9 +289,9 @@ export default function Skills() {
     <div className="skills-page">
       
       <PageHero
-        title="My Tech"
-        accent="Stack"
-        subtitle="Tools, languages, and frameworks I use to build scalable, high-performance web applications."
+        title="My"
+        accent="Skills"
+        subtitle="Tools and technologies I use to build reliable products."
       />
 
       <div className="skills-content">
