@@ -95,23 +95,27 @@ const skillsData = [
 const educationData = [
   {
     institution: "Groupe Scolaire Des Parents, Huye",
-    period: "2022",
+    shortInstitution: "Groupe Scolaire",
+    period: "2021 – 2022",
     title: "Computer System and Technology",
-    description: "This is where I fell in love with solving problems using technology. I gained hands-on skills in Networking, Basic Electronics, and Basic Electricity. I also learned Digital Phone System Installation and Computer Maintenance (both software and hardware).",
+    description: "Built my foundation in networking, electronics, digital phone systems, and computer maintenance.",
     skills: ["Networking", "Basic Electronics", "Hardware & Software", "Digital Systems"]
   },
   {
     institution: "Saint Laurent Gaseke TSS",
-    period: "2023",
+    shortInstitution: "Saint Laurent",
+    period: "2022 – 2024",
     title: "Software Development",
-    description: "This is where I learned to use programming to solve real-world business problems. I gained strong skills in Web Application Development, UI/UX Design, and Database Management, focusing heavily on writing clean code and building scalable System Architectures.",
+    description: "Studied software development, web applications, UI/UX, databases, and scalable system architecture.",
     skills: ["Web Application Development", "UI/UX Design", "Database Management", "System Architecture", "Clean Code"]
   },
   {
     institution: "Rwanda Polytechnic Musanze College",
-    period: "2025",
+    shortInstitution: "Rwanda Polytechnic",
+    period: "2025 – Present",
+    expected: "Expected 2028",
     title: "E-Commerce",
-    description: "I studied how online businesses operate, scale, and generate digital sales. I gained advanced skills in E-Commerce Solutions, SEO, and Digital Marketing. This empowered me to build highly optimized websites that actively drive revenue.",
+    description: "Currently studying e-commerce, SEO, and digital marketing, with graduation expected in 2028.",
     skills: ["E-Commerce Solutions", "SEO", "Digital Marketing", "Business Strategy"]
   }
 ];
@@ -177,17 +181,15 @@ function EducationTimeline() {
         <div className="contour-card">
           <div className="contour-card-image">
             <span className="contour-badge">{activeEdu.period}</span>
+            {activeEdu.expected && <span className="contour-expected-badge">{activeEdu.expected}</span>}
+            <span className="contour-image-caption">Education journey</span>
           </div>
           <div className="contour-card-body">
             <div className="contour-subtitle">{activeEdu.institution.split(',')[0]}</div>
             <h3 className="contour-title">{activeEdu.title}</h3>
-            <p className="contour-desc">{activeEdu.description.length > 120 ? activeEdu.description.substring(0, 120) + '...' : activeEdu.description}</p>
-            <div className="contour-link">
-              Explore chapter
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <line x1="7" y1="17" x2="17" y2="7"></line>
-                <polyline points="7 7 17 7 17 17"></polyline>
-              </svg>
+            <p className="contour-desc">{activeEdu.description}</p>
+            <div className="contour-skills" aria-label="Study areas">
+              {activeEdu.skills.slice(0, 3).map(skill => <span key={skill}>{skill}</span>)}
             </div>
           </div>
         </div>
@@ -212,7 +214,7 @@ function EducationTimeline() {
             style={{ width: `${100 / n}%` }}
           >
             <h2 className="contour-year">{edu.period}</h2>
-            <p className="contour-label">{edu.institution.split(',')[0].split(' ')[0] + ' ' + (edu.institution.split(',')[0].split(' ')[1] || '')}</p>
+            <p className="contour-label">{edu.shortInstitution}</p>
           </div>
         ))}
       </div>
