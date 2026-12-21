@@ -60,7 +60,7 @@ const timelineData = [
     title: "My Goal for the Future",
     desc: [
       "I want to contribute my efforts towards our country's goal of full digitalization.",
-      "My vision is to help all businesses—both small and large—get online and thrive.",
+      "My vision is to help all businesses, both small and large, get online and thrive.",
       "I will keep bringing different talented people together to build digital tools.",
       "We are working hard to make this dream of a connected Africa come true."
     ],
