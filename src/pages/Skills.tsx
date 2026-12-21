@@ -43,6 +43,11 @@ const icons = {
       <path d="M12.013 0c-1.34 0-2.43 1.088-2.43 2.43v19.14c0 1.34 1.09 2.43 2.43 2.43 1.342 0 2.432-1.09 2.432-2.43V2.43C14.445 1.088 13.355 0 12.013 0zm4.55 1.708l-2.022 1.168c.843.916 1.365 2.146 1.365 3.493v11.262c0 1.346-.522 2.576-1.365 3.492l2.022 1.168c1.37-1.206 2.235-2.96 2.235-4.912V5.45c0-1.952-.865-3.706-2.235-4.912zM7.438 1.708C6.068 2.914 5.203 4.668 5.203 6.62v10.76c0 1.95.865 3.705 2.235 4.91l2.022-1.167c-.843-.915-1.365-2.145-1.365-3.492V5.37C8.095 4.02 8.618 2.79 9.46 1.875l-2.022-1.167zm12.35 2.825l-2.023 1.167c.394.662.625 1.442.625 2.274v8.05c0 .83-.23 1.61-.624 2.273l2.022 1.168c.89-.96 1.447-2.274 1.447-3.714V7.27c0-1.44-.556-2.754-1.446-3.715zM4.213 4.533C3.323 5.493 2.767 6.807 2.767 8.247v7.506c0 1.44.556 2.754 1.446 3.715l2.023-1.168c-.394-.663-.625-1.443-.625-2.274V7.974c0-.832.23-1.612.624-2.275l-2.022-1.166zm19.742 2.883l-2.022 1.168c.036.215.056.435.056.66v5.51c0 .227-.02.447-.056.662l2.022 1.168c.28-.567.44-1.2.44-1.87v-5.41c0-.67-.16-1.303-.44-1.87zM.046 7.416c.28.567.44 1.2.44 1.87v5.428c0 .67-.16 1.303-.44 1.87l2.022-1.168c-.036-.215-.056-.435-.056-.66V8.163c0-.225.02-.445.056-.66L.046 7.416z"/>
     </svg>
   ),
+  django: (
+    <svg viewBox="0 0 24 24" fill="#092E20">
+      <path d="M11.146 0h3.924v16.038c-2.109.402-3.678.536-5.35.536-5.416 0-8.1-2.551-8.1-7.42C1.62 4.22 4.488 1.703 9.21 1.703c.653 0 1.24.066 1.936.201V0zm.134 4.956c-.536-.134-1.006-.201-1.677-.201-2.148 0-3.38 1.44-3.38 4.486 0 2.979 1.236 4.38 3.683 4.38.469 0 .892-.067 1.374-.134V4.956zM16.927 1.703h3.924V14.7c0 4.121-1.973 6.672-6.45 7.52l-1.05-3.282c2.589-.607 3.576-1.801 3.576-4.238V1.703z"/>
+    </svg>
+  ),
   figma: (
     <svg viewBox="0 0 24 24" fill="#F24E1E">
       <path d="M11.95 24c-3.327 0-6.025-2.697-6.025-6.024 0-3.328 2.698-6.026 6.025-6.026 3.329 0 6.026 2.698 6.026 6.026 0 3.327-2.697 6.024-6.026 6.024zm0-8.258c-1.233 0-2.234 1.002-2.234 2.234 0 1.233 1.001 2.233 2.234 2.233 1.234 0 2.235-1.001 2.235-2.233 0-1.232-1.001-2.234-2.235-2.234zm-6.025-3.791c0-3.327 2.698-6.024 6.025-6.024v12.049c-3.327 0-6.025-2.698-6.025-6.025zm2.234 0c0 1.232 1.001 2.233 2.234 2.233V7.718c-1.233 0-2.234 1.001-2.234 2.233zm9.817 0c0-3.327-2.697-6.024-6.026-6.024-3.327 0-6.025 2.697-6.025 6.024s2.698 6.025 6.025 6.025c3.329 0 6.026-2.698 6.026-6.025zm-2.235 0c0 1.232-1.001 2.233-2.234 2.233V7.718c1.233 0 2.234 1.001 2.234 2.233zM11.95 5.926c-3.327 0-6.025-2.698-6.025-6.026h12.051c0 3.328-2.698 6.026-6.026 6.026zm-2.234-3.792h4.468c0 1.233-1.001 2.234-2.234 2.234-1.233 0-2.234-1.001-2.234-2.234z"/>
@@ -116,6 +121,8 @@ const skillsData = [
   { name: 'JavaScript', category: 'Frontend', icon: icons.javascript },
   { name: 'React', category: 'Frontend', icon: icons.react },
   { name: 'WordPress', category: 'Frontend', icon: icons.wordpress },
+  { name: 'TypeScript', category: 'Frontend', icon: icons.javascript },
+  { name: 'Django', category: 'Backend', icon: icons.django },
   { name: 'PHP', category: 'Backend', icon: icons.php },
   { name: 'Python', category: 'Backend', icon: icons.python },
   { name: 'Laravel', category: 'Backend', icon: icons.laravel },
@@ -307,44 +314,34 @@ export default function Skills() {
           ))}
         </div>
 
-        <div className="skills-grid">
-          {filteredSkills.map((skill, index) => (
-            <div 
-              key={skill.name} 
-              className="skill-card-new"
-              style={{ animationDelay: `${index * 0.1}s` }}
-            >
-              
-              <div 
-                className="skill-card-bg" 
-                style={{ background: gradients[index % gradients.length] }}
-              >
-                
-                <div className="skill-card-grain"></div>
-              </div>
-              
-              
-              <div className="skill-card-folder">
-                <div className="skill-tab-content">
-                  <div className="skill-icon-wrapper-new">
-                    {skill.icon}
-                  </div>
-                </div>
-                
-                <div className="skill-folder-arrow">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
-                </div>
+        <div className="skills-orbit" aria-label="Technology skills">
+          <div className="skills-orbit-glow" aria-hidden="true" />
+          <div className="skills-orbit-ring skills-orbit-ring--outer" aria-hidden="true" />
+          <div className="skills-orbit-ring skills-orbit-ring--middle" aria-hidden="true" />
+          <div className="skills-orbit-ring skills-orbit-ring--inner" aria-hidden="true" />
 
-                <div className="skill-body-content">
-                  <h3 className="skill-name-new">{skill.name}</h3>
-                  <p className="skill-desc-new">Fully customized for {skill.category.toLowerCase()}</p>
-                </div>
+          <div className="skills-orbit-center" aria-label="Steven IMANZI">
+            <span className="skills-orbit-monogram">SI</span>
+          </div>
+
+          {filteredSkills.map((skill, index) => {
+            const ring = index % 3;
+            const ringCount = Math.ceil(filteredSkills.length / 3);
+            const ringIndex = Math.floor(index / 3);
+            const angle = -90 + (ringIndex * 360) / ringCount;
+
+            return (
+              <div
+                key={skill.name}
+                className={`skills-orbit-item skills-orbit-item--ring-${ring + 1}`}
+                style={{ '--orbit-angle': `${angle}deg` } as React.CSSProperties}
+                title={skill.name}
+              >
+                <div className="skills-orbit-logo">{skill.icon}</div>
+                <span className="skills-orbit-name">{skill.name}</span>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         
