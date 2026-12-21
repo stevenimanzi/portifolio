@@ -510,6 +510,18 @@
   gap: 1.4rem;
 }
 
+.certificates-gallery-loading {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  color: #a1a1aa;
+}
+
+.certificates-gallery-lazy {
+  min-height: 1px;
+}
+
 .certificate-card {
   min-width: 0;
   overflow: hidden;

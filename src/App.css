@@ -51,6 +51,14 @@
   padding-top: 80px; /* Offset for fixed navbar */
 }
 
+.app-route-loading {
+  display: flex;
+  min-height: 60vh;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+}
+
 /* The admin area has no floating navigation */
 .main-content-admin {
   padding-top: 0;

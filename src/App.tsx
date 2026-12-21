@@ -34,19 +34,24 @@ function Shell() {
       {!isAdmin && <Header />}
 
       <main className={isAdmin ? 'main-content main-content-admin' : 'main-content'}>
-        <Suspense fallback={<div className="adm-loading">Loading…</div>}>
-          <div key={isAdmin ? 'admin' : pathname} className={isAdmin ? undefined : 'page-fade'}>
+        <div key={isAdmin ? 'admin' : pathname} className={isAdmin ? undefined : 'page-fade'}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/skills" element={<Skills />} />
             <Route path="/services" element={<Services />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path="/admin/*" element={<AdminApp />} />
+            <Route
+              path="/admin/*"
+              element={
+                <Suspense fallback={<div className="app-route-loading">Loading admin…</div>}>
+                  <AdminApp />
+                </Suspense>
+              }
+            />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
-          </div>
-        </Suspense>
+        </div>
       </main>
 
       {!isAdmin && <Footer />}
