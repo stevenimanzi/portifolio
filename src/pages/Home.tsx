@@ -49,7 +49,7 @@ export default function Home() {
             
             <div className="syntax-main-title">
               <h1 id="main-hero-heading" className="visually-hidden" style={{ position: 'absolute', width: '1px', height: '1px', margin: '-1px', overflow: 'hidden', clip: 'rect(0, 0, 0, 0)' }}>
-                Steven Imanzi - Top Web and Software Developer in Kigali, Rwanda
+                Steven IMANZI
               </h1>
               <div className="syntax-huge-text" aria-hidden="true">
                 <span>STEVEN</span>
