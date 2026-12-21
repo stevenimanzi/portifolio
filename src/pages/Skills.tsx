@@ -23,6 +23,12 @@ const icons = {
       <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
     </svg>
   ),
+  typescript: (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path fill="#3178C6" d="M2 2h20v20H2z" />
+      <path fill="#fff" d="M12.2 11.1h-3v8.2H7.3v-8.2h-3V9.4h7.9v1.7zm7.8.3c-.5-.3-1.2-.5-1.9-.5-1 0-1.6.4-1.6 1 0 .6.5.9 1.8 1.4 1.8.7 2.6 1.4 2.6 2.9 0 1.9-1.5 3.1-3.9 3.1-1.2 0-2.3-.3-3.1-.8l.5-1.8c.8.5 1.7.8 2.6.8 1 0 1.6-.4 1.6-1.1 0-.6-.4-.9-1.6-1.4-1.8-.7-2.8-1.4-2.8-2.9 0-1.8 1.5-3 3.8-3 1 0 2 .2 2.6.6l-.6 1.7z" />
+    </svg>
+  ),
   react: (
     <svg viewBox="0 0 24 24" fill="#61DAFB">
       <path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/>
@@ -63,81 +69,21 @@ const icons = {
       <path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/>
     </svg>
   ),
-  ecommerce: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.83-3.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.13 0-.25-.11-.25-.25z"/>
-    </svg>
-  ),
-  socialmedia: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
-    </svg>
-  ),
-  ai: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M21 11.5v-1c0-.8-.7-1.5-1.5-1.5H16v-2c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4.5C3.7 9 3 9.7 3 10.5v1c-.6 0-1 .4-1 1v3c0 .6.4 1 1 1v1.5c0 .8.7 1.5 1.5 1.5h15c.8 0 1.5-.7 1.5-1.5V16c.6 0 1-.4 1-1v-3c0-.6-.4-1-1-1zM10 7h4v2h-4V7zm10 10.5H4.5v-6H19.5v6z"/>
-    </svg>
-  ),
-  cctv: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M18 10.48V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2v-4.48l4 3.98v-11l-4 3.98zm-2-.79V18H4V6h12v3.69zM10 8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3zm0 4.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
-    </svg>
-  ),
-  seo: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
-    </svg>
-  ),
-  sales: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z"/>
-    </svg>
-  ),
-  testing: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M19.8 18.4L14 10.67V6.5l1.35-1.69c.26-.33.03-.81-.39-.81H9.04c-.42 0-.65.48-.39.81L10 6.5v4.17L4.2 18.4c-.49.66-.02 1.6.8 1.6h14c.82 0 1.29-.94.8-1.6z"/>
-    </svg>
-  ),
-  analysis: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
-    </svg>
-  ),
-  database: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4zm0 2c3.87 0 6 1.5 6 2s-2.13 2-6 2-6-1.5-6-2 2.13-2 6-2zm6 12c0 .5-2.13 2-6 2s-6-1.5-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23V17zm0-5c0 .5-2.13 2-6 2s-6-1.5-6-2V9.77C7.61 10.55 9.72 11 12 11s4.39-.45 6-1.23V12z"/>
-    </svg>
-  ),
-  networking: (
-    <svg viewBox="0 0 24 24" fill="#3b82f6">
-      <path d="M4 6h18V4H4c-1.1 0-2 .9-2 2v11H0v3h14v-3H4V6zm19 2h-6c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zm-1 9h-4v-7h4v7z"/>
-    </svg>
-  )
 };
 
 const skillsData = [
-  { name: 'HTML5', category: 'Frontend', icon: icons.html },
-  { name: 'CSS', category: 'Frontend', icon: icons.css },
-  { name: 'JavaScript', category: 'Frontend', icon: icons.javascript },
-  { name: 'React', category: 'Frontend', icon: icons.react },
-  { name: 'WordPress', category: 'Frontend', icon: icons.wordpress },
-  { name: 'TypeScript', category: 'Frontend', icon: icons.javascript },
-  { name: 'Django', category: 'Backend', icon: icons.django },
-  { name: 'PHP', category: 'Backend', icon: icons.php },
-  { name: 'Python', category: 'Backend', icon: icons.python },
-  { name: 'Laravel', category: 'Backend', icon: icons.laravel },
-  { name: 'Database Management', category: 'Backend', icon: icons.database },
-  { name: 'Software Testing', category: 'Backend', icon: icons.testing },
-  { name: 'Figma', category: 'Design & Tools', icon: icons.figma },
-  { name: 'FlutterFlow', category: 'Design & Tools', icon: icons.flutterflow },
-  { name: 'CCTV Installation', category: 'Design & Tools', icon: icons.cctv },
-  { name: 'Networking', category: 'Design & Tools', icon: icons.networking },
-  { name: 'SEO & Digital Marketing', category: 'Marketing & AI', icon: icons.seo },
-  { name: 'E-Commerce', category: 'Marketing & AI', icon: icons.ecommerce },
-  { name: 'Online Sales', category: 'Marketing & AI', icon: icons.sales },
-  { name: 'Social Media Marketing', category: 'Marketing & AI', icon: icons.socialmedia },
-  { name: 'AI Engineering', category: 'Marketing & AI', icon: icons.ai },
-  { name: 'Project Analysis', category: 'Marketing & AI', icon: icons.analysis },
+  { name: 'HTML5', icon: icons.html },
+  { name: 'CSS', icon: icons.css },
+  { name: 'JavaScript', icon: icons.javascript },
+  { name: 'React', icon: icons.react },
+  { name: 'WordPress', icon: icons.wordpress },
+  { name: 'TypeScript', icon: icons.typescript },
+  { name: 'Django', icon: icons.django },
+  { name: 'PHP', icon: icons.php },
+  { name: 'Python', icon: icons.python },
+  { name: 'Laravel', icon: icons.laravel },
+  { name: 'Figma', icon: icons.figma },
+  { name: 'FlutterFlow', icon: icons.flutterflow },
 ];
 
 const educationData = [
@@ -193,6 +139,19 @@ const getCircularOffset = (index: number, currentIndex: number, totalLength: num
   else if (offset < -(totalLength - 1 - half)) offset += totalLength;
   return offset;
 };
+
+const certificateGradients = [
+  'linear-gradient(135deg, #1e00ff, #ff007b)',
+  'linear-gradient(135deg, #3b82f6, #0091ff)',
+  'linear-gradient(135deg, #ff8c00, #ff0055)',
+  'linear-gradient(135deg, #8b5cf6, #3b82f6)',
+  'linear-gradient(135deg, #ff0055, #6b00ff)',
+  'linear-gradient(135deg, #00f2fe, #4facfe)',
+  'linear-gradient(135deg, #fa709a, #fee140)',
+  'linear-gradient(135deg, #43e97b, #38f9d7)',
+  'linear-gradient(135deg, #30cfd0, #330867)',
+  'linear-gradient(135deg, #a18cd1, #fbc2eb)'
+];
 
 function EducationTimeline() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -269,28 +228,8 @@ function EducationTimeline() {
 }
 
 export default function Skills() {
-  const [activeFilter, setActiveFilter] = useState('All');
   const [certCarouselIndex, setCertCarouselIndex] = useState(1);
   const [activeCertId, setActiveCertId] = useState<number | null>(null);
-
-  const categories = ['All', 'Frontend', 'Backend', 'Design & Tools', 'Marketing & AI'];
-
-  const filteredSkills = skillsData.filter(skill => 
-    activeFilter === 'All' || skill.category === activeFilter
-  );
-
-  const gradients = [
-    'linear-gradient(135deg, #1e00ff, #ff007b)',
-    'linear-gradient(135deg, #3b82f6, #0091ff)',
-    'linear-gradient(135deg, #ff8c00, #ff0055)',
-    'linear-gradient(135deg, #8b5cf6, #3b82f6)',
-    'linear-gradient(135deg, #ff0055, #6b00ff)',
-    'linear-gradient(135deg, #00f2fe, #4facfe)',
-    'linear-gradient(135deg, #fa709a, #fee140)',
-    'linear-gradient(135deg, #43e97b, #38f9d7)',
-    'linear-gradient(135deg, #30cfd0, #330867)',
-    'linear-gradient(135deg, #a18cd1, #fbc2eb)'
-  ];
 
   return (
     <div className="skills-page">
@@ -302,18 +241,6 @@ export default function Skills() {
       />
 
       <div className="skills-content">
-        <div className="skills-filters">
-          {categories.map(category => (
-            <button
-              key={category}
-              className={`filter-btn ${activeFilter === category ? 'active' : ''}`}
-              onClick={() => setActiveFilter(category)}
-            >
-              {category}
-            </button>
-          ))}
-        </div>
-
         <div className="skills-orbit" aria-label="Technology skills">
           <div className="skills-orbit-glow" aria-hidden="true" />
           <div className="skills-orbit-ring skills-orbit-ring--outer" aria-hidden="true" />
@@ -324,17 +251,18 @@ export default function Skills() {
             <span className="skills-orbit-monogram">SI</span>
           </div>
 
-          {filteredSkills.map((skill, index) => {
+          {skillsData.map((skill, index) => {
             const ring = index % 3;
-            const ringCount = Math.ceil(filteredSkills.length / 3);
+            const ringCount = Math.ceil(skillsData.length / 3);
             const ringIndex = Math.floor(index / 3);
-            const angle = -90 + (ringIndex * 360) / ringCount;
+            const angle = -90 + (ring * 360) / (ringCount * 3) + (ringIndex * 360) / ringCount;
+            const phase = ((angle % 360) + 360) % 360;
 
             return (
               <div
                 key={skill.name}
                 className={`skills-orbit-item skills-orbit-item--ring-${ring + 1}`}
-                style={{ '--orbit-angle': `${angle}deg` } as React.CSSProperties}
+                style={{ '--orbit-angle': `${angle}deg`, '--orbit-delay': `${-(phase / 360) * 48}s` } as React.CSSProperties}
                 title={skill.name}
               >
                 <div className="skills-orbit-logo">{skill.icon}</div>
@@ -391,7 +319,7 @@ export default function Skills() {
                   }}
                 >
                   <div className="card-content-wrapper" style={{display: 'flex', flexDirection: 'column', height: '100%', width: '100%'}}>
-                    <div className="project-expanded-image" style={{width: '100%', height: '180px', flexShrink: 0, borderBottom: '1px solid rgba(255,255,255,0.1)', overflow: 'hidden', background: gradients[index % gradients.length], display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+                    <div className="project-expanded-image" style={{width: '100%', height: '180px', flexShrink: 0, borderBottom: '1px solid rgba(255,255,255,0.1)', overflow: 'hidden', background: certificateGradients[index % certificateGradients.length], display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
                       <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="1.5"><path d="M12 14c3.314 0 6-2.686 6-6s-2.686-6-6-6-6 2.686-6 6 2.686 6 6 6z" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.11" strokeLinecap="round" strokeLinejoin="round"/></svg>
                     </div>
                     

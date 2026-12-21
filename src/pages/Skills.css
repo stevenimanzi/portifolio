@@ -13,45 +13,10 @@
   padding: 4rem 2rem 6rem;
 }
 
-/* Category Filters */
-.skills-filters {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 4rem;
-  flex-wrap: wrap;
-}
-
-.filter-btn {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #aaa;
-  padding: 0.8rem 1.5rem;
-  border-radius: 30px;
-  font-family: 'Inter', sans-serif;
-  font-size: 0.95rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.filter-btn:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.1);
-}
-
-.filter-btn.active {
-  background: #3b82f6;
-  color: #ffffff;
-  border-color: #3b82f6;
-  box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
-}
-
-/* Grid Layout */
 .skills-orbit {
   position: relative;
-  width: min(760px, 100%);
-  height: 620px;
+  width: min(820px, 100%);
+  height: 800px;
   margin: 0 auto 2rem;
   border-radius: 32px;
   isolation: isolate;
@@ -83,18 +48,18 @@
 }
 
 .skills-orbit-ring--outer {
-  width: 590px;
-  height: 590px;
+  width: 700px;
+  height: 700px;
 }
 
 .skills-orbit-ring--middle {
-  width: 430px;
-  height: 430px;
+  width: 490px;
+  height: 490px;
 }
 
 .skills-orbit-ring--inner {
-  width: 250px;
-  height: 250px;
+  width: 280px;
+  height: 280px;
 }
 
 .skills-orbit-center {
@@ -118,8 +83,8 @@
 }
 
 .skills-orbit-item {
-  width: 78px;
-  height: 78px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   display: flex;
   flex-direction: column;
@@ -130,26 +95,32 @@
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), 0 0 24px rgba(59, 130, 246, 0.08);
   transform: translate(-50%, -50%) rotate(var(--orbit-angle)) translateY(var(--orbit-radius)) rotate(calc(-1 * var(--orbit-angle)));
-  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   z-index: 4;
-  animation: skillsOrbitReveal 0.55s both;
+  animation: skillsOrbitMove 48s linear infinite;
+  animation-delay: var(--orbit-delay);
 }
 
 .skills-orbit-item:hover {
   border-color: rgba(147, 197, 253, 0.65);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 28px rgba(59, 130, 246, 0.28);
-  transform: translate(-50%, -50%) rotate(var(--orbit-angle)) translateY(var(--orbit-radius)) rotate(calc(-1 * var(--orbit-angle))) scale(1.08);
+  animation-play-state: paused;
 }
 
-.skills-orbit-item--ring-1 { --orbit-radius: -125px; }
-.skills-orbit-item--ring-2 { --orbit-radius: -215px; }
-.skills-orbit-item--ring-3 { --orbit-radius: -295px; }
+.skills-orbit-item:hover .skills-orbit-logo {
+  transform: scale(1.12);
+}
+
+.skills-orbit-item--ring-1 { --orbit-radius: -140px; }
+.skills-orbit-item--ring-2 { --orbit-radius: -245px; }
+.skills-orbit-item--ring-3 { --orbit-radius: -350px; }
 
 .skills-orbit-logo {
   width: 34px;
   height: 34px;
   display: grid;
   place-items: center;
+  transition: transform 0.3s ease;
 }
 
 .skills-orbit-logo svg {
@@ -171,138 +142,15 @@
   opacity: 0.85;
 }
 
-@keyframes skillsOrbitReveal {
-  from { opacity: 0; filter: blur(4px); }
-  to { opacity: 1; filter: blur(0); }
+@keyframes skillsOrbitMove {
+ from { transform: translate(-50%, -50%) rotate(0deg) translateY(var(--orbit-radius)) rotate(0deg); }
+ to { transform: translate(-50%, -50%) rotate(360deg) translateY(var(--orbit-radius)) rotate(-360deg); }
 }
 
-/* Grid Layout */
-.skills-grid {
-  display: flex;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  gap: 2rem;
-  padding-bottom: 2rem; /* Room for scrollbar */
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-  /* Hide scrollbar for cleaner look (optional, but good for premium feel) */
-  scrollbar-width: thin;
-  scrollbar-color: rgba(255,255,255,0.2) transparent;
-}
-
-.skills-grid::-webkit-scrollbar {
-  height: 8px;
-}
-.skills-grid::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.02);
-  border-radius: 4px;
-}
-.skills-grid::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 4px;
-}
-
-/* Folder Tab Skill Cards */
-.skill-card-new {
-  position: relative;
-  border-radius: 20px;
-  height: 320px;
-  flex: 0 0 320px; /* Fixed width for horizontal scrolling */
-  scroll-snap-align: start;
-  display: flex;
-  flex-direction: column;
-  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  overflow: hidden;
-  cursor: pointer;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-  background: #101015;
-}
-
-.skill-card-new:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-}
-
-.skill-card-bg {
-  position: absolute;
-  top: 0; left: 0; width: 100%; height: 100%;
-  z-index: 0;
-}
-
-.skill-card-grain {
-  position: absolute;
-  top: 0; left: 0; width: 100%; height: 100%;
-  opacity: 0.4;
-  /* Simple CSS noise effect */
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-}
-
-.skill-card-folder {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 75%;
-  background: #0d0d12;
-  /* The "Folder Tab" shape clip path! */
-  clip-path: polygon(0 0, 35% 0, 48% 18%, 100% 18%, 100% 100%, 0 100%);
-  z-index: 1;
-  padding: 1.5rem;
-  transition: background 0.4s ease;
-}
-
-.skill-card-new:hover .skill-card-folder {
-  background: #14141d;
-}
-
-.skill-tab-content {
-  position: absolute;
-  top: 12px;
-  left: 1.5rem;
-}
-
-.skill-icon-wrapper-new {
-  width: 32px;
-  height: 32px;
-  color: #fff;
-}
-
-.skill-icon-wrapper-new svg {
-  width: 100%;
-  height: 100%;
-}
-
-.skill-folder-arrow {
-  position: absolute;
-  top: 25%;
-  right: 1.5rem;
-  color: #666;
-  transition: color 0.3s ease, transform 0.3s ease;
-}
-
-.skill-card-new:hover .skill-folder-arrow {
-  color: #fff;
-  transform: translate(3px, -3px);
-}
-
-.skill-body-content {
-  position: absolute;
-  bottom: 1.5rem;
-  left: 1.5rem;
-  right: 1.5rem;
-}
-
-.skill-name-new {
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: #fff;
-  margin-bottom: 0.3rem;
-}
-
-.skill-desc-new {
-  font-size: 0.9rem;
-  color: #888;
-  line-height: 1.4;
+@media (prefers-reduced-motion: reduce) {
+ .skills-orbit-item {
+   animation: none;
+ }
 }
 
 /* Education Journey Section */
@@ -499,23 +347,24 @@
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .skills-orbit {
-    width: 100%;
-    height: 470px;
+    width: min(calc(100vw - 16px), 480px);
+    height: min(calc(100vw - 16px), 480px);
+    margin-left: calc(50% - 50vw + 8px);
   }
 
   .skills-orbit-ring--outer {
-    width: 430px;
-    height: 430px;
+    width: 330px;
+    height: 330px;
   }
 
   .skills-orbit-ring--middle {
-    width: 310px;
-    height: 310px;
+    width: 230px;
+    height: 230px;
   }
 
   .skills-orbit-ring--inner {
-    width: 190px;
-    height: 190px;
+    width: 140px;
+    height: 140px;
   }
 
   .skills-orbit-center {
@@ -529,13 +378,13 @@
   }
 
   .skills-orbit-item {
-    width: 58px;
-    height: 58px;
+    width: 54px;
+    height: 54px;
   }
 
-  .skills-orbit-item--ring-1 { --orbit-radius: -95px; }
-  .skills-orbit-item--ring-2 { --orbit-radius: -155px; }
-  .skills-orbit-item--ring-3 { --orbit-radius: -215px; }
+  .skills-orbit-item--ring-1 { --orbit-radius: -70px; }
+  .skills-orbit-item--ring-2 { --orbit-radius: -115px; }
+  .skills-orbit-item--ring-3 { --orbit-radius: -165px; }
 
   .skills-orbit-logo {
     width: 27px;
@@ -543,7 +392,7 @@
   }
 
   .skills-orbit-name {
-    width: 88px;
+    width: 82px;
     font-size: 0.58rem;
   }
 
@@ -572,24 +421,40 @@
     margin-bottom: 3rem;
   }
   
-  .skills-grid {
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-  }
-
-  /* one card fits the row, with a sliver of the next one to invite a swipe */
-  .skill-card-new {
-    flex: 0 0 min(320px, 84%);
-  }
-  
-  .filter-btn {
-    padding: 0.6rem 1.2rem;
-    font-size: 0.85rem;
-  }
-  
   .edu-card {
     padding: 1.5rem;
   }
+}
+
+@media (max-width: 400px) {
+  .skills-orbit-ring--outer {
+    width: min(290px, calc(100vw - 70px));
+    height: min(290px, calc(100vw - 70px));
+  }
+
+  .skills-orbit-ring--middle {
+    width: min(220px, calc(100vw - 180px));
+    height: min(220px, calc(100vw - 180px));
+  }
+
+  .skills-orbit-item {
+    width: 48px;
+    height: 48px;
+  }
+
+  .skills-orbit-item--ring-1 { --orbit-radius: -70px; }
+  .skills-orbit-item--ring-2 { --orbit-radius: -105px; }
+  .skills-orbit-item--ring-3 { --orbit-radius: -145px; }
+
+  .skills-orbit-logo {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media (max-width: 360px) {
+  .skills-orbit-item--ring-2 { --orbit-radius: -95px; }
+  .skills-orbit-item--ring-3 { --orbit-radius: -125px; }
 }
 
 /* PDF Certificate Thumbnails */
