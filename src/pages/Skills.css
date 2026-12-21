@@ -539,15 +539,6 @@
     #0c1220;
 }
 
-.certificate-preview::before {
-  position: absolute;
-  inset: 0;
-  background-image: linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 24px 24px;
-  content: '';
-  pointer-events: none;
-}
-
 .certificate-number {
   position: absolute;
   top: 0.8rem;
@@ -571,7 +562,7 @@
   z-index: 1;
   display: flex;
   width: 100%;
-  height: 196px;
+  height: 210px;
   align-items: center;
   justify-content: center;
   overflow: hidden;
@@ -603,16 +594,27 @@
   outline-offset: -3px;
 }
 
-.certificate-preview-frame .react-pdf__Document,
-.certificate-preview-frame .react-pdf__Page {
+.certificate-preview-frame .react-pdf__Document {
   display: flex;
+  min-width: 0;
   width: 100%;
   height: 100%;
   align-items: center;
   justify-content: center;
 }
 
+.certificate-preview-frame .react-pdf__Page {
+  display: flex;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100%;
+  max-height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
 .certificate-preview-frame .react-pdf__Page canvas {
+  display: block;
   width: auto !important;
   height: auto !important;
   max-width: 100%;
@@ -701,7 +703,7 @@
 .cert-modal-overlay {
   position: fixed;
   inset: 0;
-  z-index: 9999;
+  z-index: 10000;
   display: flex;
   align-items: center;
   justify-content: center;

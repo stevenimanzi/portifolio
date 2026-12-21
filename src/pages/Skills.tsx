@@ -1,16 +1,28 @@
-import React, { useState, useEffect } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import './Skills.css';
 import PageHero from '../components/PageHero';
 import cssLogo from '../assets/logos/css3-original.svg';
 import figmaLogo from '../assets/logos/figma-original.svg';
 import laravelLogo from '../assets/logos/laravel-original.svg';
+import cLogo from '../assets/logos/c-original.svg';
+import cppLogo from '../assets/logos/cplusplus-original.svg';
 import { Document, Page, pdfjs } from 'react-pdf';
 import 'react-pdf/dist/Page/AnnotationLayer.css';
 import 'react-pdf/dist/Page/TextLayer.css';
 
-pdfjs.GlobalWorkerOptions.workerSrc = `//unpkg.com/pdfjs-dist@${pdfjs.version}/build/pdf.worker.min.mjs`;
+pdfjs.GlobalWorkerOptions.workerSrc = new URL('pdfjs-dist/build/pdf.worker.min.mjs', import.meta.url).toString();
 
 const icons = {
+  c: <img className="skills-orbit-logo-img" src={cLogo} alt="" aria-hidden="true" />,
+  cpp: <img className="skills-orbit-logo-img" src={cppLogo} alt="" aria-hidden="true" />,
+  sql: (
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <rect x="3" y="3" width="58" height="58" rx="13" fill="#087E8B" />
+      <path d="M14 17c0-4 8-7 18-7s18 3 18 7-8 7-18 7-18-3-18-7Zm0 0v15c0 4 8 7 18 7s18-3 18-7V17M14 32c0 4 8 7 18 7s18-3 18-7" fill="none" stroke="#a5f3fc" strokeWidth="3" />
+      <text x="32" y="53" fill="#fff" fontFamily="Arial, sans-serif" fontSize="15" fontWeight="700" textAnchor="middle">SQL</text>
+    </svg>
+  ),
   html: (
     <svg viewBox="0 0 24 24" fill="#E34F26">
       <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
@@ -73,6 +85,9 @@ const skillsData = [
   { name: 'React', icon: icons.react },
   { name: 'WordPress', icon: icons.wordpress },
   { name: 'TypeScript', icon: icons.typescript },
+  { name: 'C', icon: icons.c },
+  { name: 'C++', icon: icons.cpp },
+  { name: 'SQL', icon: icons.sql },
   { name: 'Django', icon: icons.django },
   { name: 'PHP', icon: icons.php },
   { name: 'Python', icon: icons.python },
@@ -126,6 +141,67 @@ const certificatesData = [
   { id: 8, name: "DTP Academy", file: cert4, type: "Academy", desc: "Digital Transformation Professionals Academy induction and coursework." },
   { id: 9, name: "5th Kyu Karate", file: cert1, type: "Martial Arts", desc: "Discipline, focus, and continuous self-improvement in traditional Karate." },
 ];
+
+type CertificateItem = (typeof certificatesData)[number];
+
+function CertificatePreview({ certificate, index, onOpen }: { certificate: CertificateItem; index: number; onOpen: () => void }) {
+  const previewRef = useRef<HTMLDivElement>(null);
+  const [isNearViewport, setIsNearViewport] = useState(() => typeof IntersectionObserver === 'undefined');
+
+  useEffect(() => {
+    const element = previewRef.current;
+    if (!element || typeof IntersectionObserver === 'undefined') return;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry?.isIntersecting) {
+        setIsNearViewport(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: '320px' });
+
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <article className="certificate-card">
+      <div className="certificate-preview" ref={previewRef}>
+        <span className="certificate-number">{String(index + 1).padStart(2, '0')}</span>
+        <div className="certificate-preview-frame">
+          {isNearViewport ? (
+            <Document
+              file={certificate.file}
+              loading={<span className="certificate-preview-status">Loading preview…</span>}
+              error={<span className="certificate-preview-status">Preview unavailable</span>}
+              onLoadError={error => console.error(`Unable to load ${certificate.name} preview`, error)}
+            >
+              <Page pageNumber={1} width={280} renderTextLayer={false} renderAnnotationLayer={false} />
+            </Document>
+          ) : (
+            <span className="certificate-preview-status">Preview loads as you scroll</span>
+          )}
+        </div>
+        <button
+          type="button"
+          className="certificate-preview-button"
+          onClick={onOpen}
+          aria-label={`Preview ${certificate.name} certificate`}
+        >
+          <span className="certificate-preview-hint">Open certificate <span aria-hidden="true">↗</span></span>
+        </button>
+      </div>
+
+      <div className="certificate-card-content">
+        <span className="certificate-type">{certificate.type}</span>
+        <h3 className="certificate-name">{certificate.name}</h3>
+        <p className="certificate-description">{certificate.desc}</p>
+        <button type="button" className="certificate-view-button" onClick={onOpen}>
+          View certificate <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </article>
+  );
+}
 
 function EducationTimeline() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -264,43 +340,13 @@ export default function Skills() {
           </header>
 
           <div className="certificates-grid">
-            {certificatesData.map((cert, index) => (
-              <article className="certificate-card" key={cert.id}>
-                <div className="certificate-preview">
-                  <span className="certificate-number">{String(index + 1).padStart(2, '0')}</span>
-                  <div className="certificate-preview-frame">
-                    <Document
-                      file={cert.file}
-                      loading={<span className="certificate-preview-status">Loading preview…</span>}
-                      error={<span className="certificate-preview-status">Preview unavailable</span>}
-                      onLoadError={error => console.error(`Unable to load ${cert.name} preview`, error)}
-                    >
-                      <Page pageNumber={1} width={320} renderTextLayer={false} renderAnnotationLayer={false} />
-                    </Document>
-                  </div>
-                  <button
-                    type="button"
-                    className="certificate-preview-button"
-                    onClick={() => setActiveCertId(cert.id)}
-                    aria-label={`Preview ${cert.name} certificate`}
-                  >
-                    <span className="certificate-preview-hint">Open certificate <span aria-hidden="true">↗</span></span>
-                  </button>
-                </div>
-
-                <div className="certificate-card-content">
-                  <span className="certificate-type">{cert.type}</span>
-                  <h3 className="certificate-name">{cert.name}</h3>
-                  <p className="certificate-description">{cert.desc}</p>
-                  <button
-                    type="button"
-                    className="certificate-view-button"
-                    onClick={() => setActiveCertId(cert.id)}
-                  >
-                    View certificate <span aria-hidden="true">→</span>
-                  </button>
-                </div>
-              </article>
+            {certificatesData.map((certificate, index) => (
+              <CertificatePreview
+                key={certificate.id}
+                certificate={certificate}
+                index={index}
+                onOpen={() => setActiveCertId(certificate.id)}
+              />
             ))}
           </div>
 
@@ -310,7 +356,7 @@ export default function Skills() {
             if (!cert) return null;
             const hasPrev = certIndex > 0;
             const hasNext = certIndex < certificatesData.length - 1;
-            return (
+            return createPortal(
               <div className="cert-modal-overlay" onClick={() => setActiveCertId(null)}>
                 <div
                   className="cert-modal"
@@ -376,7 +422,8 @@ export default function Skills() {
                     </button>
                   </div>
                 </div>
-              </div>
+              </div>,
+              document.body
             );
           })()}
         </section>

@@ -3,6 +3,15 @@
   background-color: transparent;
 }
 
+.services-page > .page-hero {
+  height: 32vh;
+  min-height: 280px;
+}
+
+.services-page .services-carousel-wrap .framer-tc-section {
+  padding-top: 1.25rem;
+}
+
 .services-deck-wrap {
   width: 100%;
   position: relative;
@@ -10,6 +19,14 @@
 }
 
 @media (max-width: 768px) {
+  .services-page > .page-hero {
+    min-height: 280px;
+  }
+
+  .services-page .services-carousel-wrap .framer-tc-section {
+    padding-top: 0.75rem;
+  }
+
   .services-deck-wrap {
     margin-top: 0;
   }
